@@ -3,17 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Виртуальный мемориал памяти учеников школы, погибших в годы Великой Отечественной войны.">
-  <title>Онлайн-мемориал | Лицей №3</title>
+  <meta name="description" content="Виртуальный мемориал памяти учеников школы № 13, погибших в годы Великой Отечественной войны.">
+  <title>Онлайн-мемориал | Лицей № 3</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top">ЛИЦЕЙ №3 <span>Виртуальный мемориал</span></a>
+      <a class="brand" href="#top" aria-label="Лицей № 3 — виртуальный мемориал">
+        <img class="brand-logo" src="images/branding/lyceum-logo.webp" alt="Оригинальный логотип лицея № 3">
+        <span class="brand-caption"><strong>Лицей № 3</strong><small>Виртуальный мемориал</small></span>
+      </a>
       <nav aria-label="Основная навигация">
         <a href="#memorial">Мемориал</a>
-        <a href="#history">История</a>
+        <a href="#history">Первая доска</a>
         <a href="#school">Школа в годы войны</a>
         <a href="#memory">Память сегодня</a>
       </nav>
@@ -24,7 +27,7 @@
     <section class="intro container">
       <p class="eyebrow">Память поколений · 1941–1945</p>
       <h1>Они учились в нашей школе.<br>Они защищали Родину.</h1>
-      <p class="lead">Виртуальный мемориал, посвящённый ученикам школы, погибшим в годы Великой Отечественной войны.</p>
+      <p class="lead">Виртуальный мемориал, посвящённый ученикам школы № 13, погибшим в годы Великой Отечественной войны.</p>
       <a class="button" href="#memorial">Перейти к мемориалу</a>
     </section>
 
@@ -34,13 +37,32 @@
         <h2 class="light">Мемориальная доска</h2>
         <p class="section-lead light">Выберите имя, чтобы открыть биографию.</p>
         <div class="memorial-plaque">
-          <div class="star" aria-hidden="true">★</div>
-          <h3>ПАМЯТИ ПАВШИХ</h3>
-          <p class="plaque-years">1941 — 1945</p>
+          <div class="plaque-star" aria-hidden="true">★</div>
+          <p class="plaque-inscription">Они были учениками нашей школы и отдали свои жизни за Советскую Родину в суровые годы Великой Отечественной войны</p>
+          <div class="plaque-divider" aria-hidden="true"></div>
           <div class="names-grid" id="names-list">
             <!-- Имена будут добавлены из js/biographies.js -->
           </div>
-          <p class="eternal-line">Вечная память героям</p>
+          <div class="eternal-flame" aria-hidden="true">
+            <svg viewBox="0 0 180 142" role="img" aria-label="Вечный огонь">
+              <defs>
+                <linearGradient id="flameGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#e1c58b"/>
+                  <stop offset="0.55" stop-color="#b28a4d"/>
+                  <stop offset="1" stop-color="#806039"/>
+                </linearGradient>
+                <linearGradient id="flameLight" x1="0" y1="0" x2="0.8" y2="1">
+                  <stop offset="0" stop-color="#fff0c8"/>
+                  <stop offset="1" stop-color="#d6ad68"/>
+                </linearGradient>
+              </defs>
+              <path d="M89 12 C84 34 64 46 66 67 C55 60 51 49 54 37 C37 53 34 72 42 89 C50 106 68 115 90 115 C112 115 130 106 138 89 C146 72 139 51 123 37 C124 53 116 64 107 69 C111 47 101 27 89 12Z" fill="url(#flameGold)" stroke="#806039" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M90 49 C84 65 73 73 77 89 C80 101 88 105 96 101 C108 95 110 81 101 68 C100 79 94 85 89 87 C94 72 93 60 90 49Z" fill="url(#flameLight)"/>
+              <path d="M90 91 L102 111 L125 106 L111 125 L119 137 L90 130 L61 137 L69 125 L55 106 L78 111Z" fill="#9b7944" stroke="#70552f" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M90 99 L99 116 L117 112 L105 126 L90 122 L75 126 L63 112 L81 116Z" fill="#c5a36a" opacity=".8"/>
+            </svg>
+          </div>
+          <p class="eternal-line">Вечная память героям!</p>
         </div>
       </div>
     </section>
@@ -50,9 +72,16 @@
         <p class="eyebrow">История мемориала</p>
         <h2>Как появилась первая мемориальная доска</h2>
       </div>
-      <div class="text-card">
-        <p> блаблабла будет рассказ о создании первой мемориальной доски в школе №13: когда она появилась, кто участвовал в её создании и как собирались сведения об учениках.</p>
-        <p class="source-note">Добавьте сюда подтверждённые сведения и подписи к архивным фотографиям.</p>
+      <div class="history-feature">
+        <figure class="featured-photo">
+          <img src="images/history/opening-honor-guard.jpg" alt="Почётный караул на церемонии открытия мемориальной доски 6 мая 1972 года" data-zoom data-caption="Почётный караул на открытии мемориальной доски. 6 мая 1972 года.">
+          <figcaption>Почётный караул на открытии мемориальной доски. 6 мая 1972 года.</figcaption>
+        </figure>
+        <div class="text-card history-copy">
+          <p>6 мая 1972 года у школы состоялась церемония открытия мемориальной доски, посвящённой её выпускникам, погибшим в годы Великой Отечественной войны.</p>
+          <p>На сохранившихся фотографиях запечатлены участники торжественного мероприятия, выступления и почётный караул.</p>
+          <a class="text-link gallery-link" href="history-gallery.html">Посмотреть дополнительные фотографии <span aria-hidden="true">→</span></a>
+        </div>
       </div>
     </section>
 
@@ -61,9 +90,12 @@
         <div>
           <p class="eyebrow">1941–1945</p>
           <h2>Школа в годы Великой Отечественной войны</h2>
-          <p>Здесь разместите историю школы в военные годы, сведения об учениках и учителях, а также фотографии и документы из школьного архива.</p>
+          <p>Здесь размещается история школы в военные годы, сведения об учениках и учителях, а также материалы школьного архива.</p>
         </div>
-        <div class="archive-placeholder">Место для архивной фотографии</div>
+        <figure class="section-photo">
+          <img src="images/school/school-building-archive.jpg" alt="Историческое здание школы № 13" data-zoom data-caption="Историческое здание школы № 13. Дата съёмки уточняется.">
+          <figcaption>Историческое здание школы № 13. Дата съёмки уточняется.</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -72,20 +104,34 @@
         <p class="eyebrow">Память продолжается</p>
         <h2>Они остаются в нашей памяти</h2>
       </div>
-      <div class="text-card">
-        <p>Здесь расскажите о том, как память о погибших учениках сохраняется сегодня: о митингах 9 Мая, возложении цветов и участии школьников и педагогов в памятных мероприятиях.</p>
+      <div class="memory-layout">
+        <div class="text-card">
+          <p>Здесь рассказывается о том, как память о погибших учениках сохраняется сегодня: о памятных мероприятиях, митингах 9 Мая, возложении цветов и участии школьников и педагогов.</p>
+        </div>
+        <figure class="section-photo memory-photo" data-photo-slot>
+          <a class="photo-zoom-link" href="images/memory/memory-today.jpg" data-caption="Памятное мероприятие в лицее. Подпись можно изменить.">
+            <img src="images/history/IMG_3370 (1).JPG" alt="Фотография памятного мероприятия в лицее" data-zoom data-caption="Памятное мероприятие в лицее. Подпись можно изменить.">
+          </a>
+          <div class="empty-photo-message">Место для фотографии памятного мероприятия</div>
+          <figcaption>Памятное мероприятие в лицее. Подпись можно изменить.</figcaption>
+          <!-- Чтобы добавить фото: помести его в images/memory/ и назови memory-today.jpg. -->
+        </figure>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>Лицей №3</strong><p>Виртуальный мемориал памяти учеников</p></div>
-      <p>Помним. Гордимся. Сохраняем память.</p>
+      <div><strong>Лицей № 3</strong><p>Виртуальный мемориал памяти учеников</p></div>
+      <p>Помним. Сохраняем память.</p>
     </div>
   </footer>
-
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" type="button" aria-label="Закрыть увеличенное фото">×</button>
+    <figure class="lightbox-figure"><img src="" alt=""><figcaption></figcaption></figure>
+  </div>
   <script src="js/biographies.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/lightbox.js"></script>
 </body>
 </html>

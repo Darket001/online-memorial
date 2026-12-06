@@ -11,6 +11,8 @@ if (person) {
     const photo = document.querySelector("#person-photo");
     photo.src = person.photo;
     photo.alt = `Фотография: ${person.fullName}`;
+    photo.dataset.zoom = "true";
+    photo.dataset.caption = `Фотография: ${person.fullName}`;
     photo.hidden = false;
   }
   if (person.original) {

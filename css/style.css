@@ -101,10 +101,27 @@ figcaption { padding: 10px 5px 2px; color: #5e6668; font-size: 13px; line-height
   .brand-logo { width: 54px; height: 54px; }
   .intro { padding: 52px 0; }
   .memorial-section { padding: 48px 0 56px; }
-  .memorial-plaque { padding: 28px 14px 22px; border-width: 6px; }
-  .memorial-plaque::before { inset: 6px; }
-  .names-grid { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; gap: 0; max-width: 440px; }
-  .name-link { font-size: 15px; }
+  .memorial-plaque { padding: 24px 10px 20px; border-width: 5px; }
+  .memorial-plaque::before { inset: 5px; }
+  .plaque-inscription {
+    font-size: 14px;
+    line-height: 1.45;
+    letter-spacing: .025em;
+  }
+  .names-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(12, auto);
+    grid-auto-flow: column;
+    gap: 0 8px;
+    max-width: 100%;
+  }
+  .name-link {
+    font-size: 12px;
+    line-height: 1.35;
+    padding: 10px 2px;
+    overflow-wrap: break-word;
+  }
   .history-feature, .two-columns, .memory-layout, .biography-layout { grid-template-columns: 1fr; }
   .history-gallery { grid-template-columns: 1fr; }
   .gallery-item img { height: auto; max-height: 420px; }
